@@ -28,5 +28,21 @@ The program displays:
 - Words Per Minute (WPM): Typing speed.
 - Accuracy: Percentage of correctly typed characters.
 
+  Example Output
+
+Type the following sentence as fast as you can:
+The quick brown fox jumps over the lazy dog.
+
+Press Enter when you are ready...
+
+Start typing:
+The quick brown fox jumps over the lazy dog.
+
+Results:
+Time taken: 10.5 seconds
+Words typed: 9
+Typing speed: 51.43 words per minute
+Accuracy: 100.00%
+
 ## Author
 Tirth Patel
